@@ -1,0 +1,9 @@
+[project]
+name = "sqlite-backup-keeper"
+version = "0.1.0"
+description = "Copy live SQLite databases with the backup API"
+authors = [{ name = "itekbil" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+sqlitebackup = "src.sqlitebackup:main"
